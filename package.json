@@ -1,0 +1,10 @@
+{
+  "name": "@local/dsh-local-probe",
+  "version": "0.1.0",
+  "description": "Opt-in read-only loopback probe for DeepSeek Harness",
+  "type": "module",
+  "main": "./index.mjs",
+  "engines": {"node": ">=24"},
+  "dsh": {"bundle": {"patch": ["./cordis.patch.yml"]}},
+  "scripts": {"test": "node --test test/*.test.mjs"}
+}
